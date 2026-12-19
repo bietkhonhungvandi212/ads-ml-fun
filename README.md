@@ -1,6 +1,16 @@
-# ads-ml Phase 1
+# ads-ml 
 
 This phase is a production-shaped monolith: data boundaries, model code, evaluation, and a training entry point are separated, but run in one Python package.
+
+## Data
+
+Datasets live in `data/` (gitignored) — download them manually:
+
+- **Avazu CTR** → https://www.kaggle.com/c/avazu-ctr-prediction/data
+  Accept the competition rules first (downloads return 403 otherwise), or use the Kaggle CLI: `kaggle competitions download -c avazu-ctr-prediction -p data/avazu-ctr-prediction && cd data/avazu-ctr-prediction && unzip '*.zip'`
+  Expected files: `train.gz`, `test.gz`, `sampleSubmission.gz`.
+- **FairJob** → Criteo fairness dataset (original file: `criteo_fairness_dataset_2024-01-01_2024-05-20.csv`, gzipped here as `data/fairjob.csv.gz`).
+  TODO(owner): fill in the exact Criteo download URL you used.
 
 ## Run checks
 
